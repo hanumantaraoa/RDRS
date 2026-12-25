@@ -1,7 +1,1050 @@
 {
-  "last_updated": "2026-12-25 15:19:53.747540",
-  "total_events": 49,
+  "last_updated": "2026-12-25 20:59:35.524389",
+  "total_events": 214,
   "alerts": [
+    {
+      "timestamp": "2026-12-25 20:59:35.451605",
+      "id": 184,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.411368",
+      "id": 183,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.377249",
+      "id": 182,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.348843",
+      "id": 181,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.314355",
+      "id": 180,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.286274",
+      "id": 179,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.258315",
+      "id": 178,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.230598",
+      "id": 177,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.189887",
+      "id": 176,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.162364",
+      "id": 175,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.125519",
+      "id": 174,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.098147",
+      "id": 173,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.063465",
+      "id": 172,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.030061",
+      "id": 171,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:35.003121",
+      "id": 170,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.974210",
+      "id": 169,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.945013",
+      "id": 168,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.915613",
+      "id": 167,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.886581",
+      "id": 166,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.852478",
+      "id": 165,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.810456",
+      "id": 164,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.780872",
+      "id": 163,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.752795",
+      "id": 162,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.726231",
+      "id": 161,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.695332",
+      "id": 160,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.667892",
+      "id": 159,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.640883",
+      "id": 158,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.612876",
+      "id": 157,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.561177",
+      "id": 156,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.522862",
+      "id": 155,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.472080",
+      "id": 154,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.442810",
+      "id": 153,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.415171",
+      "id": 152,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.388466",
+      "id": 151,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.356086",
+      "id": 150,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.318023",
+      "id": 149,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.290081",
+      "id": 148,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed. | Correlated resource computational execution utilization spike observed.",
+      "score": 85.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.254889",
+      "id": 147,
+      "process": "High frequency modification event burst pattern detected. | Mass manipulation/extension rename transformations observed.",
+      "score": 70.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.215433",
+      "id": 146,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.185593",
+      "id": 145,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.146159",
+      "id": 144,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.109463",
+      "id": 143,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.083337",
+      "id": 142,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.046135",
+      "id": 141,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:34.018055",
+      "id": 140,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.990476",
+      "id": 139,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.952867",
+      "id": 138,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.915892",
+      "id": 137,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.884034",
+      "id": 136,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.857820",
+      "id": 135,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.832314",
+      "id": 134,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.774576",
+      "id": 133,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.682605",
+      "id": 132,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.657430",
+      "id": 131,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.632249",
+      "id": 130,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.522990",
+      "id": 129,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:33.220913",
+      "id": 128,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:32.824927",
+      "id": 127,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:32.450355",
+      "id": 126,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:32.358676",
+      "id": 125,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:32.192626",
+      "id": 124,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:32.064843",
+      "id": 123,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.927001",
+      "id": 122,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.825708",
+      "id": 121,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.685070",
+      "id": 120,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.653436",
+      "id": 119,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.625119",
+      "id": 118,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.576131",
+      "id": 117,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.543749",
+      "id": 116,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.517402",
+      "id": 115,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.471233",
+      "id": 114,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.443686",
+      "id": 113,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.407188",
+      "id": 112,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.379920",
+      "id": 111,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.353289",
+      "id": 110,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.324195",
+      "id": 109,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.275404",
+      "id": 108,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.245713",
+      "id": 107,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.207912",
+      "id": 106,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.181284",
+      "id": 105,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.139074",
+      "id": 104,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.087327",
+      "id": 103,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:31.031835",
+      "id": 102,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.980345",
+      "id": 101,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.945646",
+      "id": 100,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.897148",
+      "id": 99,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.852628",
+      "id": 98,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.811194",
+      "id": 97,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.782950",
+      "id": 96,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.752700",
+      "id": 95,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.723783",
+      "id": 94,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.696030",
+      "id": 93,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.656155",
+      "id": 92,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.620752",
+      "id": 91,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.582934",
+      "id": 90,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.543399",
+      "id": 89,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.500021",
+      "id": 88,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.473164",
+      "id": 87,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.446311",
+      "id": 86,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.408564",
+      "id": 85,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.369264",
+      "id": 84,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.334186",
+      "id": 83,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.286669",
+      "id": 82,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.188257",
+      "id": 81,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.117109",
+      "id": 80,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.080376",
+      "id": 79,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:30.000778",
+      "id": 78,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.935292",
+      "id": 77,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.875517",
+      "id": 76,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.782134",
+      "id": 75,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.734040",
+      "id": 74,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.684251",
+      "id": 73,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.637238",
+      "id": 72,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.524765",
+      "id": 71,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.422853",
+      "id": 70,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.297800",
+      "id": 69,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.227935",
+      "id": 68,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.154585",
+      "id": 67,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.115811",
+      "id": 66,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.083712",
+      "id": 65,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.052023",
+      "id": 64,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:29.015513",
+      "id": 63,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.982997",
+      "id": 62,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.945344",
+      "id": 61,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.919729",
+      "id": 60,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.860098",
+      "id": 59,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.829019",
+      "id": 58,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.799632",
+      "id": 57,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.771502",
+      "id": 56,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.746509",
+      "id": 55,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.719139",
+      "id": 54,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.693423",
+      "id": 53,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.667800",
+      "id": 52,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.641233",
+      "id": 51,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.593107",
+      "id": 50,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.555849",
+      "id": 49,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.530581",
+      "id": 48,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.502145",
+      "id": 47,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.465265",
+      "id": 46,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.439885",
+      "id": 45,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.398396",
+      "id": 44,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.362094",
+      "id": 43,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.335820",
+      "id": 42,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.309463",
+      "id": 41,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.266471",
+      "id": 40,
+      "process": "High frequency modification event burst pattern detected. | Correlated resource computational execution utilization spike observed.",
+      "score": 55.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.241314",
+      "id": 39,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.217083",
+      "id": 38,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.191865",
+      "id": 37,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
+    {
+      "timestamp": "2026-12-25 20:59:28.149207",
+      "id": 36,
+      "process": "High frequency modification event burst pattern detected.",
+      "score": 40.0,
+      "desc": "Simulated Interdiction"
+    },
     {
       "timestamp": "2026-10-16 06:43:32.112775",
       "id": 35,
